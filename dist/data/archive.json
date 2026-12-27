@@ -1,0 +1,1054 @@
+{
+  "catalog": {
+    "version": 1,
+    "name": "OpenNut",
+    "homepage": "https://opennut.org/",
+    "repository": "https://github.com/opennut-ai/opennut",
+    "mission": "Inspired by Noah’s Ark, OpenNut aims to preserve farming and nutrition knowledge so communities can grow food again after a disaster.",
+    "public_record_started": "2026-12-27",
+    "last_metrics_snapshot": "2026-12-27T07:42:44.742Z",
+    "study_status": "proposal",
+    "field_observations": 0,
+    "execution": "No autonomous execution. Observations are evidence, not instructions.",
+    "values": "https://github.com/opennut-ai/opennut/blob/main/VALUES.md",
+    "contributions": "https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md",
+    "skill": "https://github.com/opennut-ai/opennut/blob/main/.agents/skills/opennut/SKILL.md",
+    "license": "https://github.com/opennut-ai/opennut/blob/main/LICENSE",
+    "pages": [
+      "https://opennut.org/",
+      "https://opennut.org/uae/",
+      "https://opennut.org/share/",
+      "https://opennut.org/community/",
+      "https://opennut.org/farms/",
+      "https://opennut.org/roles/",
+      "https://opennut.org/pilot/",
+      "https://opennut.org/industries/",
+      "https://opennut.org/volunteer/",
+      "https://opennut.org/investors/",
+      "https://opennut.org/expenses/",
+      "https://opennut.org/dashboard/",
+      "https://opennut.org/data/",
+      "https://opennut.org/coin/",
+      "https://opennut.org/privacy/"
+    ],
+    "archive": "https://opennut.org/data/archive.json",
+    "files": [
+      {
+        "name": "proposals.json",
+        "description": "Volunteer proposals recorded on GitHub",
+        "url": "https://opennut.org/data/proposals.json"
+      },
+      {
+        "name": "pilot-01-actions.csv",
+        "description": "Blank decision and action log",
+        "url": "https://opennut.org/data/pilot-01-actions.csv"
+      },
+      {
+        "name": "pilot-01-transfer.json",
+        "description": "Proposed Chiang Mai to UAE transfer evaluation",
+        "url": "https://opennut.org/data/pilot-01-transfer.json"
+      },
+      {
+        "name": "pilot-01-plants.csv",
+        "description": "Blank individual plant log",
+        "url": "https://opennut.org/data/pilot-01-plants.csv"
+      },
+      {
+        "name": "pilot-01-environment.csv",
+        "description": "Blank environmental measurement log",
+        "url": "https://opennut.org/data/pilot-01-environment.csv"
+      },
+      {
+        "name": "pilot-01-budget.json",
+        "description": "Pilot 01 planning scenarios in THB, separate from spending",
+        "url": "https://opennut.org/data/pilot-01-budget.json"
+      },
+      {
+        "name": "pilot-01-capture.csv",
+        "description": "Blank media index for private use only",
+        "url": "https://opennut.org/data/pilot-01-capture.csv"
+      },
+      {
+        "name": "pilot-01.json",
+        "description": "Baby bok choy pilot plan and raw nutrient reference values",
+        "url": "https://opennut.org/data/pilot-01.json"
+      },
+      {
+        "name": "pilot-01-log.csv",
+        "description": "Blank field log template for Pilot 01",
+        "url": "https://opennut.org/data/pilot-01-log.csv"
+      },
+      {
+        "name": "study.json",
+        "description": "Proposed Chiang Mai field study",
+        "url": "https://opennut.org/data/study.json"
+      },
+      {
+        "name": "observations.json",
+        "description": "Released field observations",
+        "url": "https://opennut.org/data/observations.json"
+      },
+      {
+        "name": "observation.schema.json",
+        "description": "Field record JSON Schema 2020-12",
+        "url": "https://opennut.org/data/observation.schema.json"
+      },
+      {
+        "name": "daily.csv",
+        "description": "Daily website and repository counts",
+        "url": "https://opennut.org/data/daily.csv"
+      },
+      {
+        "name": "contributors.json",
+        "description": "Public GitHub usernames and main branch commit totals",
+        "url": "https://opennut.org/data/contributors.json"
+      },
+      {
+        "name": "history.json",
+        "description": "Archive of daily aggregates and GitHub snapshots",
+        "url": "https://opennut.org/data/history.json"
+      },
+      {
+        "name": "ledger.json",
+        "description": "Personal budget, out-of-pocket expenses and confirmed receipts",
+        "url": "https://opennut.org/data/ledger.json"
+      },
+      {
+        "name": "dictionary.json",
+        "description": "Definitions and limitations",
+        "url": "https://opennut.org/data/dictionary.json"
+      }
+    ]
+  },
+  "files": {
+    "proposals.json": [
+      {
+        "title": "Turn verified OpenNut contributions into AI-assisted research video updates",
+        "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/ai-research-video-updates.md",
+        "status": "proposal"
+      },
+      {
+        "title": "OpenNut Community: a welcoming space for shared ideas",
+        "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/community-space.md",
+        "status": "proposal"
+      },
+      {
+        "title": "Make OpenNut multilingual and accessible to more people",
+        "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/multilingual-accessibility.md",
+        "status": "proposal"
+      },
+      {
+        "title": "Explore a US-facing GoFundMe campaign for OpenNut",
+        "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/us-gofundme-community-fundraising.md",
+        "status": "proposal"
+      },
+      {
+        "title": "Add a website-wide AI assistant for search, navigation and idea sharing",
+        "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/website-wide-ai-assistant.md",
+        "status": "proposal"
+      }
+    ],
+    "pilot-01-actions.csv": "task_id,prior_task_id,plot_alias,day_from_planting,trigger,evidence_ids,observed_state,goal,alternatives,reason,action,actor_or_tool_class,tool_dimensions_and_units,target_station,local_reference_frame,quantity,unit,measurement_uncertainty,expected_result,observed_result,verification,exception,recovery,human_intervention,missing_reason\n",
+    "pilot-01-transfer.json": {
+      "version": 1,
+      "source_study": "chiang-mai-01",
+      "pilot": "pilot-01",
+      "lab_mission": "Capture reproducible field evidence in Chiang Mai, including decisions, exceptions and failed operations.",
+      "project_mission": "Use the Chiang Mai dataset to establish and harvest a UAE crop without human intervention.",
+      "status": "research plan only",
+      "autonomous_execution_authorized": false,
+      "uae_site": null,
+      "results": null,
+      "links": {
+        "field": "pilot-01-log.csv",
+        "environment": "pilot-01-environment.csv",
+        "media": "pilot-01-capture.csv",
+        "plants": "pilot-01-plants.csv",
+        "decisions": "pilot-01-actions.csv"
+      },
+      "join_rules": [
+        "Give each task one stable task_id across all files.",
+        "Use plot_alias and station_id for environmental series. Link by time interval and recorded timezone.",
+        "Use bed, row, station and replacement_number for plants. Store location only in the plot frame.",
+        "Keep raw data private. Retain the version, units, measurement error, calibration and release permission of each exported record."
+      ],
+      "local_checks": [
+        "site access and constraints",
+        "soil texture, pH, salinity and drainage",
+        "water quality, availability and delivery",
+        "temperature, humidity, radiation and wind",
+        "cultivar and growing environment",
+        "equipment geometry, calibration and safety limits"
+      ],
+      "milestones": [
+        "independent reconstruction",
+        "held-out UAE observation and local comparison",
+        "simulation with faults",
+        "supervised isolated task tests",
+        "supervised full cycle",
+        "independently reviewed intervention-free cycle"
+      ],
+      "outcomes": [
+        "human interventions by type",
+        "completed tasks",
+        "missing evidence",
+        "emergency stops",
+        "harvested heads",
+        "edible kg per m2",
+        "irrigation L per edible kg",
+        "energy kWh per edible kg"
+      ],
+      "missing_value_rule": "Blank means unknown. Record why. Withhold any dependent recommendation."
+    },
+    "pilot-01-plants.csv": "bed,row,station,replacement_number,day_from_planting,x_cm,y_cm,position_uncertainty_cm,status,canopy_width_cm,damage,harvest_batch,task_id\n",
+    "pilot-01-environment.csv": "plot_alias,station_id,day_from_planting,local_timestamp_with_offset,device_id,variable,value,unit,height_or_depth_cm,method,calibration_reference,accuracy,quality_flag,gap_reason,source,task_id\n",
+    "pilot-01-budget.json": {
+      "pilot": "pilot-01",
+      "status": "planning scenarios only, no approved spending",
+      "currency": "THB",
+      "planning_thb_per_usd": 32,
+      "recommended_scenario": "Instrumented first cycle",
+      "extra_person_hours_in_recommended_scenario": {
+        "camera_setup_and_checks": 6,
+        "sample_and_sensor_management": 6,
+        "backup_and_media_review": 12
+      },
+      "price_check": "2026-12-27",
+      "basis": "One 10 m² growing cycle. Borrowed site, phone, computer, hoe, rake, hose, containers and existing backup space. No household or accommodation. No rent, major earthworks, new irrigation supply or remediation.",
+      "reserve_percent": 15,
+      "columns": [
+        "item",
+        "quantity",
+        "unit_thb",
+        "evidence_key_or_allowance"
+      ],
+      "sources": {
+        "CMU water": "https://techserv.eng.cmu.ac.th/detail.php?id=151",
+        "CMU": "https://agri.cmu.ac.th/2017/files/download/%E0%B8%A31_2568_300468.pdf",
+        "HomePro compost": "https://www.homepro.co.th/p/1235166",
+        "HomePro scale": "https://www.homepro.co.th/p/888180800098",
+        "Advice": "https://www.advice.co.th/nescen-n070/product/productlist/harddisk-storage/022856",
+        "Big Camera": "https://www.bigcamera.co.th/dji-osmo-action-4"
+      },
+      "stages": {
+        "Site review": [
+          [
+            "Return trip for site walk",
+            1,
+            300,
+            "allowance"
+          ],
+          [
+            "Basic soil panel, one sample",
+            1,
+            700,
+            "CMU"
+          ],
+          [
+            "Water E. coli indicator test",
+            1,
+            700,
+            "CMU water"
+          ],
+          [
+            "Water assessment, submission and other checks",
+            1,
+            800,
+            "allowance"
+          ]
+        ],
+        "Crop and field visits": [
+          [
+            "Baby variety seed packets",
+            2,
+            60,
+            "allowance"
+          ],
+          [
+            "Mature compost, 30 kg bag",
+            2,
+            299,
+            "HomePro compost"
+          ],
+          [
+            "Mulch and test-guided amendments",
+            1,
+            400,
+            "allowance"
+          ],
+          [
+            "Row protection and supports if needed",
+            1,
+            600,
+            "allowance"
+          ],
+          [
+            "Water and power provision",
+            1,
+            200,
+            "allowance"
+          ],
+          [
+            "Local supply and harvest trips",
+            2,
+            300,
+            "allowance"
+          ]
+        ],
+        "Reusable field kit": [
+          [
+            "Marked watering can and measuring jug",
+            1,
+            250,
+            "allowance"
+          ],
+          [
+            "Tape, stakes, string and plot labels",
+            1,
+            300,
+            "allowance"
+          ],
+          [
+            "Gloves, hand tools, cleaning kit and notebook",
+            1,
+            500,
+            "allowance"
+          ],
+          [
+            "Digital scale up to 5 kg",
+            1,
+            340,
+            "HomePro scale"
+          ],
+          [
+            "Manual rain gauge",
+            1,
+            200,
+            "allowance"
+          ]
+        ],
+        "Phone recording": [
+          [
+            "Phone clamp and small tripod",
+            1,
+            450,
+            "allowance"
+          ],
+          [
+            "Power bank and cable",
+            1,
+            650,
+            "allowance"
+          ]
+        ],
+        "Optional dedicated equipment": [
+          [
+            "Action camera with onboard sound",
+            1,
+            11620,
+            "Big Camera"
+          ],
+          [
+            "Compatible memory card and hands-free mount",
+            1,
+            1500,
+            "allowance"
+          ],
+          [
+            "External 1 TB backup drive",
+            1,
+            3190,
+            "Advice"
+          ]
+        ],
+        "Optional mapping and sensors": [
+          [
+            "Temperature and humidity logger",
+            1,
+            1500,
+            "allowance"
+          ],
+          [
+            "Water meter and connectors",
+            1,
+            1000,
+            "allowance"
+          ],
+          [
+            "Camera targets and fixed reference frame",
+            1,
+            500,
+            "allowance"
+          ]
+        ],
+        "Instrumented first cycle": [
+          [
+            "Repeat basic soil panel at harvest",
+            1,
+            700,
+            "CMU"
+          ],
+          [
+            "Repeat water indicator test",
+            1,
+            700,
+            "CMU water"
+          ],
+          [
+            "Risk-based lab tests, soil and water chemistry",
+            1,
+            3500,
+            "allowance"
+          ],
+          [
+            "Spare card, batteries, charger and weather protection",
+            1,
+            2800,
+            "allowance"
+          ],
+          [
+            "Second 1 TB drive for off-site copy",
+            1,
+            3190,
+            "Advice"
+          ],
+          [
+            "Two logging soil moisture and temperature probes",
+            2,
+            1750,
+            "allowance"
+          ],
+          [
+            "Radiation shield and weather logger stand",
+            1,
+            800,
+            "allowance"
+          ],
+          [
+            "Microphone wind protection and retention strap",
+            1,
+            500,
+            "allowance"
+          ]
+        ]
+      },
+      "labour_model": {
+        "note": "Resource estimate only. Obtain a local service quote before scheduling paid work. Assume an on-site caretaker without daily commuting.",
+        "person_hours": {
+          "walk_and_coordination": 4,
+          "bed_and_sowing": 8,
+          "42_daily_checks_at_20_minutes": 14,
+          "6_weekly_surveys": 3,
+          "harvest_and_weighing": 5,
+          "data_and_review": 6
+        },
+        "planning_thb_per_hour": 150
+      }
+    },
+    "pilot-01-capture.csv": "schema_version,task_id,plot_alias,day_from_planting,action,tool,object,precondition,outcome,exception,media_id,local_start_iso_with_offset,duration_s,video_fps,audio_hz,sync_offset_ms,local_x_cm,local_y_cm,position_uncertainty_cm,measurement_method,sha256,recording_consent,release_consent,rights_review,privacy_review,release_status,delete_by\n",
+    "pilot-01.json": {
+      "id": "pilot-01",
+      "study": "chiang-mai-01",
+      "region": "Chiang Mai, Thailand",
+      "status": "planned, seeking a local volunteer",
+      "crop": "baby bok choy",
+      "target_plants": 100,
+      "approximate_plot_m2": 10,
+      "review_days_after_germination": 35,
+      "results": null,
+      "budget": "pilot-01-budget.json",
+      "field_log": "pilot-01-log.csv",
+      "private_capture_template": "pilot-01-capture.csv",
+      "release_plan": [
+        "v1 reviewed field measurements",
+        "v2 consent-cleared annotated task clips",
+        "v3 calibrated spatial and sensor records"
+      ],
+      "household_participation": false,
+      "food_reference": "Raw bok choy, edible portion. Proxy for baby bok choy, not a measured harvest.",
+      "basis_g": 100,
+      "sources": {
+        "additional_composition": "https://tera.poradna.net/files/42341-cabbage-and-other-vegetables-pdf#page=1",
+        "additional_fields": "USDA SR24, raw pak-choi, cholesterol, B5, choline, copper, manganese, selenium",
+        "composition": "https://edis.ifas.ufl.edu/publication/HS1337/pdf#page=4",
+        "daily_values": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+        "energy": "https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label",
+        "timing": "https://www.uog.edu/_resources/files/wptrc/BokChoy.pdf#page=3"
+      },
+      "columns": [
+        "nutrient",
+        "unit",
+        "amount_per_100_g",
+        "daily_reference_or_null"
+      ],
+      "reference_note": "FDA Daily Values for adults and ages 4 and up. Energy uses a general 2000 kcal benchmark. Divide amount by reference and multiply by 100. Null means no comparison made.",
+      "groups": {
+        "Energy and macronutrients": [
+          [
+            "Energy",
+            "kcal",
+            13,
+            2000
+          ],
+          [
+            "Protein",
+            "g",
+            1.5,
+            50
+          ],
+          [
+            "Carbohydrate",
+            "g",
+            2.18,
+            275
+          ],
+          [
+            "Fiber",
+            "g",
+            1,
+            28
+          ],
+          [
+            "Total sugars",
+            "g",
+            1.18,
+            null
+          ],
+          [
+            "Fat",
+            "g",
+            0.2,
+            78
+          ],
+          [
+            "Saturated fat",
+            "g",
+            0.027,
+            20
+          ],
+          [
+            "Monounsaturated fat",
+            "g",
+            0.011,
+            null
+          ],
+          [
+            "Polyunsaturated fat",
+            "g",
+            0.096,
+            null
+          ],
+          [
+            "Cholesterol",
+            "mg",
+            0,
+            300
+          ],
+          [
+            "Water",
+            "g",
+            95.32,
+            null
+          ]
+        ],
+        "Vitamins": [
+          [
+            "Vitamin C",
+            "mg",
+            45,
+            90
+          ],
+          [
+            "Vitamin K",
+            "µg",
+            45.5,
+            120
+          ],
+          [
+            "Vitamin A (RAE)",
+            "µg",
+            223,
+            900
+          ],
+          [
+            "Folate (DFE)",
+            "µg",
+            66,
+            400
+          ],
+          [
+            "Vitamin B6",
+            "mg",
+            0.194,
+            1.7
+          ],
+          [
+            "Thiamin (B1)",
+            "mg",
+            0.04,
+            1.2
+          ],
+          [
+            "Riboflavin (B2)",
+            "mg",
+            0.07,
+            1.3
+          ],
+          [
+            "Niacin (B3)",
+            "mg",
+            0.5,
+            null
+          ],
+          [
+            "Vitamin B12",
+            "µg",
+            0,
+            2.4
+          ],
+          [
+            "Pantothenic acid (B5)",
+            "mg",
+            0.088,
+            5
+          ],
+          [
+            "Choline",
+            "mg",
+            6.4,
+            550
+          ],
+          [
+            "Vitamin D",
+            "µg",
+            0,
+            20
+          ],
+          [
+            "Vitamin E",
+            "mg",
+            0.09,
+            15
+          ]
+        ],
+        "Minerals": [
+          [
+            "Calcium",
+            "mg",
+            105,
+            1300
+          ],
+          [
+            "Potassium",
+            "mg",
+            252,
+            4700
+          ],
+          [
+            "Magnesium",
+            "mg",
+            19,
+            420
+          ],
+          [
+            "Iron",
+            "mg",
+            0.8,
+            18
+          ],
+          [
+            "Phosphorus",
+            "mg",
+            37,
+            1250
+          ],
+          [
+            "Sodium",
+            "mg",
+            65,
+            2300
+          ],
+          [
+            "Zinc",
+            "mg",
+            0.19,
+            11
+          ],
+          [
+            "Copper",
+            "mg",
+            0.021,
+            0.9
+          ],
+          [
+            "Manganese",
+            "mg",
+            0.159,
+            2.3
+          ],
+          [
+            "Selenium",
+            "µg",
+            0.5,
+            55
+          ]
+        ]
+      }
+    },
+    "pilot-01-log.csv": "task_id,plot_alias,day_from_planting,task,variety,area_m2,spacing_cm,conditions,seeds_sown,seedlings_emerged,transplants,replacements,surviving_plants,irrigation_L,rain_mm,labour_min,input,input_quantity,input_unit,operating_cost_THB,equipment_cost_THB,harvest_count,gross_g,edible_g,measurement_method,uncertainty,notes\n",
+    "study.json": {
+      "id": "chiang-mai-01",
+      "name": "Chiang Mai family farm study",
+      "status": "proposal",
+      "question": "Can a family of three meet its basic nutritional needs through regenerative agriculture with a partner farm?",
+      "location": {
+        "region": "Chiang Mai",
+        "country": "TH"
+      },
+      "household_size": 3,
+      "planned_sources": [
+        "first-person video",
+        "first-person audio",
+        "geospatial observations",
+        "harvest records"
+      ],
+      "public_location_resolution": "region",
+      "proposed_method": [
+        "Describe the starting conditions of a plot without revealing a household or precise location.",
+        "Document each task in order, including its inputs, tools, duration, conditions and observed outcome.",
+        "Link harvests to the plot and prior tasks. Distinguish total harvested mass from edible mass.",
+        "Link any nutrition estimate to a food composition source, measurement basis and uncertainty. Record missing evidence as unknown.",
+        "Review evidence, consent and rights before releasing a record."
+      ],
+      "open_questions": [
+        "Which nutritional reference values and study period should be used?",
+        "How should crop losses, food obtained elsewhere and gaps in measurement be handled?",
+        "What evidence would justify transferring a task to another climate or a robot?"
+      ],
+      "validated_protocol": false,
+      "autonomous_execution_authorized": false,
+      "results": null
+    },
+    "observations.json": [],
+    "observation.schema.json": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "https://opennut.org/data/observation.schema.json",
+      "title": "OpenNut public field observation v1",
+      "description": "A reviewed observation of one task, never a machine command. Exclude names, precise locations, raw media and private records.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "study",
+        "plot",
+        "sequence",
+        "month",
+        "crop",
+        "conditions",
+        "task",
+        "inputs",
+        "outcome",
+        "measurements",
+        "source",
+        "review",
+        "license",
+        "execution"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "study": {
+          "const": "chiang-mai-01"
+        },
+        "plot": {
+          "$ref": "#/$defs/id",
+          "description": "Public plot alias with no geographic encoding."
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "previous": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "month": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "crop": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "conditions": {
+          "$ref": "#/$defs/text"
+        },
+        "task": {
+          "$ref": "#/$defs/text"
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quantity"
+          }
+        },
+        "outcome": {
+          "$ref": "#/$defs/text"
+        },
+        "limitations": {
+          "$ref": "#/$defs/text"
+        },
+        "measurements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quantity"
+          }
+        },
+        "source": {
+          "$ref": "#/$defs/text",
+          "description": "Public evidence citation or record reference, without personal details."
+        },
+        "review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "evidence",
+            "privacy",
+            "rights",
+            "consent"
+          ],
+          "properties": {
+            "evidence": {
+              "const": "reviewed"
+            },
+            "privacy": {
+              "const": "reviewed"
+            },
+            "rights": {
+              "const": "cleared"
+            },
+            "consent": {
+              "enum": [
+                "explicit-public-release",
+                "no-human-data"
+              ]
+            }
+          }
+        },
+        "license": {
+          "$ref": "#/$defs/text",
+          "description": "Approved SPDX license identifier for this specific release."
+        },
+        "execution": {
+          "const": "observation-only"
+        }
+      },
+      "$defs": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,63}$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "quantity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "value",
+            "unit",
+            "method",
+            "uncertainty"
+          ],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/text"
+            },
+            "value": {
+              "type": "number"
+            },
+            "unit": {
+              "enum": [
+                "kg",
+                "g",
+                "mg",
+                "L",
+                "mL",
+                "m2",
+                "mm",
+                "min",
+                "Cel",
+                "kcal",
+                "kJ",
+                "count",
+                "%"
+              ]
+            },
+            "method": {
+              "$ref": "#/$defs/text",
+              "description": "Measurement method or estimation source including the basis of any nutrition estimate."
+            },
+            "uncertainty": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "description": "Absolute uncertainty in the same unit, or null if unknown."
+            }
+          }
+        }
+      }
+    },
+    "daily.csv": "date_utc,estimated_visits,page_views,stars,forks,watchers,open_issues,open_pull_requests,contributors,authored_commits,visible_seconds,actions\n2026-12-27,,,0,1,0,1,0,1,28,,\n",
+    "contributors.json": {
+      "asOf": "2026-12-27T07:42:44.742Z",
+      "head": "0e1b2e30fb5ce79018cc1072eece971d98dad501",
+      "people": [
+        {
+          "login": "amaljosea",
+          "commits": 28
+        }
+      ]
+    },
+    "history.json": {
+      "start": "2026-12-27",
+      "github": {
+        "2026-12-27": {
+          "stars": 0,
+          "forks": 1,
+          "watchers": 0,
+          "openIssues": 1,
+          "openPulls": 0,
+          "contributors": 1,
+          "commits": 28
+        }
+      },
+      "web": {},
+      "lastSnapshot": "2026-12-27T07:42:44.742Z",
+      "partial": {
+        "asOf": "2026-12-27T07:42:45.052Z",
+        "views": 30,
+        "visits": 6
+      }
+    },
+    "ledger.json": [
+      {
+        "date": "2026-12-26",
+        "type": "expense",
+        "currency": "AED",
+        "minor": 77142,
+        "item": "opennut.ai registration, 2 years",
+        "category": "Registration",
+        "paid_by": "Amal",
+        "payment_source": "personal funds"
+      },
+      {
+        "date": "2026-12-26",
+        "type": "expense",
+        "currency": "AED",
+        "minor": 6600,
+        "item": "opennut.ai protection, 2 years",
+        "category": "Domain protection",
+        "paid_by": "Amal",
+        "payment_source": "personal funds"
+      },
+      {
+        "date": "2026-12-26",
+        "type": "expense",
+        "currency": "AED",
+        "minor": 3700,
+        "item": "opennut.org registration, 1 year",
+        "category": "Registration",
+        "paid_by": "Amal",
+        "payment_source": "personal funds"
+      },
+      {
+        "date": "2026-12-26",
+        "type": "expense",
+        "currency": "AED",
+        "minor": 3300,
+        "item": "opennut.org protection, 1 year",
+        "category": "Domain protection",
+        "paid_by": "Amal",
+        "payment_source": "personal funds"
+      },
+      {
+        "date": "2026-12-26",
+        "type": "expense",
+        "currency": "AED",
+        "minor": 73,
+        "item": "ICANN fee",
+        "category": "ICANN fee",
+        "paid_by": "Amal",
+        "payment_source": "personal funds"
+      },
+      {
+        "date": "2026-12-26",
+        "type": "expense",
+        "currency": "AED",
+        "minor": 4541,
+        "item": "VAT",
+        "category": "VAT",
+        "paid_by": "Amal",
+        "payment_source": "personal funds"
+      },
+      {
+        "date": null,
+        "type": "personal_budget",
+        "currency": "USD",
+        "minor": 1000000,
+        "item": "Held personally by Amal",
+        "received_by_project": false
+      }
+    ],
+    "dictionary.json": {
+      "version": 1,
+      "time": "UTC. Website data starts partway through 2026-12-27. The public timeline begins with repository creation, not legal incorporation.",
+      "missing": "An absent day, blank CSV cell or null means unknown or unavailable. Zero means no recorded events, which can also result from instrumentation failure.",
+      "history.json": {
+        "lastSnapshot": "UTC time of the latest GitHub snapshot",
+        "github": "Daily point-in-time counts for opennut-ai/opennut. Watchers are subscribers. Open issues exclude open pull requests.",
+        "partial": "Current UTC day at the time of the snapshot. Only visits and views. Excluded from daily.csv and replaced on refresh.",
+        "web": "Completed days only. Measurement requires opt-in. No visitor identifier or unique visitor metric.",
+        "sessions": "Times a tab opted in, including repeat opt-ins. No unique user count.",
+        "views": "Accepted page loads",
+        "visits": "Opt-in starts and subsequent arrivals with an external or absent referrer",
+        "groups": "Separate daily histograms. Counts under 5 are omitted. Never join dimensions to infer people.",
+        "visibleSeconds": "Foreground tab seconds, including idle time. Released for days with at least five opt-ins.",
+        "actions": "Selected clicks and general link copies. Released from five actions in a UTC day. Each action type must independently qualify for a breakdown.",
+        "country": "Approximate country code or Unknown, per arrival",
+        "source": "Broad referral category per arrival",
+        "path": "Known page path per view",
+        "device": "Inferred device class per arrival",
+        "browser": "Inferred browser family per arrival",
+        "system": "Inferred operating system per arrival"
+      },
+      "contributors.json": "Snapshot of public GitHub User logins and authored commit counts reachable from the recorded main branch head. Bot accounts and unlinked identities are omitted.",
+      "ledger.json": {
+        "minor": "Integer hundredths of the stated currency",
+        "expense": "Documented expense",
+        "income": "Confirmed receipt",
+        "personal_budget": "Budget held personally by Amal, excluded from project income and bank balances"
+      },
+      "observations.json": "Array of reviewed observations. See observation.schema.json for fields, permitted units and review requirements. Empty means no release.",
+      "study.json": "Proposed scope and method, not findings or executable instructions"
+    }
+  }
+}
