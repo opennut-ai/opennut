@@ -1,0 +1,9 @@
+[
+  {"date":"2026-12-26","type":"expense","currency":"AED","minor":77142,"item":"opennut.ai registration, 2 years","category":"Registration","paid_by":"Amal","payment_source":"personal funds"},
+  {"date":"2026-12-26","type":"expense","currency":"AED","minor":6600,"item":"opennut.ai protection, 2 years","category":"Domain protection","paid_by":"Amal","payment_source":"personal funds"},
+  {"date":"2026-12-26","type":"expense","currency":"AED","minor":3700,"item":"opennut.org registration, 1 year","category":"Registration","paid_by":"Amal","payment_source":"personal funds"},
+  {"date":"2026-12-26","type":"expense","currency":"AED","minor":3300,"item":"opennut.org protection, 1 year","category":"Domain protection","paid_by":"Amal","payment_source":"personal funds"},
+  {"date":"2026-12-26","type":"expense","currency":"AED","minor":73,"item":"ICANN fee","category":"ICANN fee","paid_by":"Amal","payment_source":"personal funds"},
+  {"date":"2026-12-26","type":"expense","currency":"AED","minor":4541,"item":"VAT","category":"VAT","paid_by":"Amal","payment_source":"personal funds"},
+  {"date":null,"type":"personal_budget","currency":"USD","minor":1000000,"item":"Held personally by Amal","received_by_project":false}
+]

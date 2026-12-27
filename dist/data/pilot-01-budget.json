@@ -1,0 +1,72 @@
+{
+  "pilot":"pilot-01",
+  "status":"planning scenarios only, no approved spending",
+  "currency":"THB",
+  "planning_thb_per_usd":32,
+  "recommended_scenario":"Instrumented first cycle",
+  "extra_person_hours_in_recommended_scenario":{"camera_setup_and_checks":6,"sample_and_sensor_management":6,"backup_and_media_review":12},
+  "price_check":"2026-12-27",
+  "basis":"One 10 m² growing cycle. Borrowed site, phone, computer, hoe, rake, hose, containers and existing backup space. No household or accommodation. No rent, major earthworks, new irrigation supply or remediation.",
+  "reserve_percent":15,
+  "columns":["item","quantity","unit_thb","evidence_key_or_allowance"],
+  "sources":{
+    "CMU water":"https://techserv.eng.cmu.ac.th/detail.php?id=151",
+    "CMU":"https://agri.cmu.ac.th/2017/files/download/%E0%B8%A31_2568_300468.pdf",
+    "HomePro compost":"https://www.homepro.co.th/p/1235166",
+    "HomePro scale":"https://www.homepro.co.th/p/888180800098",
+    "Advice":"https://www.advice.co.th/nescen-n070/product/productlist/harddisk-storage/022856",
+    "Big Camera":"https://www.bigcamera.co.th/dji-osmo-action-4"
+  },
+  "stages":{
+    "Site review":[
+      ["Return trip for site walk",1,300,"allowance"],
+      ["Basic soil panel, one sample",1,700,"CMU"],
+      ["Water E. coli indicator test",1,700,"CMU water"],
+      ["Water assessment, submission and other checks",1,800,"allowance"]
+    ],
+    "Crop and field visits":[
+      ["Baby variety seed packets",2,60,"allowance"],
+      ["Mature compost, 30 kg bag",2,299,"HomePro compost"],
+      ["Mulch and test-guided amendments",1,400,"allowance"],
+      ["Row protection and supports if needed",1,600,"allowance"],
+      ["Water and power provision",1,200,"allowance"],
+      ["Local supply and harvest trips",2,300,"allowance"]
+    ],
+    "Reusable field kit":[
+      ["Marked watering can and measuring jug",1,250,"allowance"],
+      ["Tape, stakes, string and plot labels",1,300,"allowance"],
+      ["Gloves, hand tools, cleaning kit and notebook",1,500,"allowance"],
+      ["Digital scale up to 5 kg",1,340,"HomePro scale"],
+      ["Manual rain gauge",1,200,"allowance"]
+    ],
+    "Phone recording":[
+      ["Phone clamp and small tripod",1,450,"allowance"],
+      ["Power bank and cable",1,650,"allowance"]
+    ],
+    "Optional dedicated equipment":[
+      ["Action camera with onboard sound",1,11620,"Big Camera"],
+      ["Compatible memory card and hands-free mount",1,1500,"allowance"],
+      ["External 1 TB backup drive",1,3190,"Advice"]
+    ],
+    "Optional mapping and sensors":[
+      ["Temperature and humidity logger",1,1500,"allowance"],
+      ["Water meter and connectors",1,1000,"allowance"],
+      ["Camera targets and fixed reference frame",1,500,"allowance"]
+    ],
+    "Instrumented first cycle":[
+      ["Repeat basic soil panel at harvest",1,700,"CMU"],
+      ["Repeat water indicator test",1,700,"CMU water"],
+      ["Risk-based lab tests, soil and water chemistry",1,3500,"allowance"],
+      ["Spare card, batteries, charger and weather protection",1,2800,"allowance"],
+      ["Second 1 TB drive for off-site copy",1,3190,"Advice"],
+      ["Two logging soil moisture and temperature probes",2,1750,"allowance"],
+      ["Radiation shield and weather logger stand",1,800,"allowance"],
+      ["Microphone wind protection and retention strap",1,500,"allowance"]
+    ]
+  },
+  "labour_model":{
+    "note":"Resource estimate only. Obtain a local service quote before scheduling paid work. Assume an on-site caretaker without daily commuting.",
+    "person_hours":{"walk_and_coordination":4,"bed_and_sowing":8,"42_daily_checks_at_20_minutes":14,"6_weekly_surveys":3,"harvest_and_weighing":5,"data_and_review":6},
+    "planning_thb_per_hour":150
+  }
+}
