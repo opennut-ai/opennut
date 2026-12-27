@@ -1,0 +1,29 @@
+# OpenNut
+
+> OpenNut is an open research project inspired by Noah’s Ark. Its goal is to preserve farming and nutrition knowledge for communities rebuilding after a disaster. The Chiang Mai study is a proposal. No validated farm protocol or autonomous actions are available.
+
+## Public resources
+
+- [Pilot 01](https://opennut.org/pilot/): field plan, volunteer invitation and nutrition references
+- [Data library](https://opennut.org/data/): interpretation, consent and release rules
+- [Catalog](https://opennut.org/data/catalog.json): machine-readable index and status
+- [Complete public data](https://opennut.org/data/archive.json): one JSON download
+- [Volunteer proposals recorded on GitHub](https://opennut.org/data/proposals.json)
+- [Blank decision and action log](https://opennut.org/data/pilot-01-actions.csv)
+- [Proposed Chiang Mai to UAE transfer evaluation](https://opennut.org/data/pilot-01-transfer.json)
+- [Blank individual plant log](https://opennut.org/data/pilot-01-plants.csv)
+- [Blank environmental measurement log](https://opennut.org/data/pilot-01-environment.csv)
+- [Pilot 01 planning scenarios in THB, separate from spending](https://opennut.org/data/pilot-01-budget.json)
+- [Blank media index for private use only](https://opennut.org/data/pilot-01-capture.csv)
+- [Baby bok choy pilot plan and raw nutrient reference values](https://opennut.org/data/pilot-01.json)
+- [Blank field log template for Pilot 01](https://opennut.org/data/pilot-01-log.csv)
+- [Proposed Chiang Mai field study](https://opennut.org/data/study.json)
+- [Released field observations](https://opennut.org/data/observations.json)
+- [Field record JSON Schema 2020-12](https://opennut.org/data/observation.schema.json)
+- [Daily website and repository counts](https://opennut.org/data/daily.csv)
+- [Public GitHub usernames and main branch commit totals](https://opennut.org/data/contributors.json)
+- [Archive of daily aggregates and GitHub snapshots](https://opennut.org/data/history.json)
+- [Personal budget, out-of-pocket expenses and confirmed receipts](https://opennut.org/data/ledger.json)
+- [Definitions and limitations](https://opennut.org/data/dictionary.json)
+- [Public dashboard](https://opennut.org/dashboard/): dated metrics and limitations
+- [Source and version history](https://github.com/opennut-ai/opennut): inspect changes and reproduce the site
