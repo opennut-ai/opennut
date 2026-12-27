@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenNut public dashboard | OpenNut</title>
+<meta name="description" content="OpenNut public dashboard. OpenNut’s public research record began on 27 Dec 2026, when we opened the GitHub repository. We archive new counts daily.">
+<link rel="canonical" href="https://opennut.org/dashboard/">
+<link rel="describedby" type="application/json" href="/data/catalog.json">
+<link rel="icon" href="/assets/nut.svg">
+<link rel="stylesheet" href="/style.css">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex,nofollow">
+<script defer src="/visit.js"></script>
+</head>
+<body data-preview="true">
+<aside><strong>OpenNut staging</strong> · Review only. Submissions and visit recording are disabled.</aside>
+<header>
+<a class="brand" href="/"><img src="/assets/nut.svg" width="44" height="42" alt="">OpenNut</a>
+<nav aria-label="Main"><a href="/community/">Community</a> <a href="/pilot/">Pilot 01</a> <a href="/dashboard/" aria-current="page">Dashboard</a> <a href="/data/">Open data</a></nav>
+<div class="reach">
+
+<details id="audience">
+<summary><span class="signal"></span> <span data-count="activeTabs">—</span><span class="online-label">online</span></summary>
+<div class="audience-body flyout">
+<strong>Live activity</strong>
+<p class="presence-controls"><button id="presence" aria-describedby="presence-note" hidden>Show me online</button>
+<span id="presence-note" role="status"></span></p>
+<p>Estimated visible tabs sharing presence in the last 15–30 seconds. One person can open several tabs. “Show me online” shares a signal only, without a page or visitor ID.</p>
+<p><span data-count="today.visits">—</span> visits today · <span data-count="totals.views">—</span> page views since counting began</p>
+<p id="period"></p><p id="localtime"></p><p id="timer" hidden></p>
+<strong>Where visits came from</strong>
+<p>No country totals to show yet.</p>
+<p>Completed UTC days only. Countries appear after five opted-in arrivals in a day. Ages are not collected.</p>
+<a href="/dashboard/#reach">Dashboard</a> · <a href="/dashboard/#spread">Growth</a> · <a href="/share/">Share</a>
+</div>
+</details>
+<details id="sharing">
+<summary id="share-link" aria-label="Share OpenNut">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg><span>Share</span>
+</summary>
+<div class="flyout">
+<strong>Share OpenNut</strong>
+<p>Invite someone to explore the farm trial.</p>
+<div class="copy-line"><a href="https://opennut.org/#shared">opennut.org</a><button type="button" id="quick-copy" hidden>Copy link</button></div>
+<button type="button" id="native-share" hidden>Share with an app</button>
+<a href="/share/">More ways to share</a>
+</div>
+</details>
+
+<details id="site-menu">
+<summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></summary>
+<nav class="flyout" aria-label="Explore OpenNut">
+<div class="small-nav"><a href="/community/">Community</a> <a href="/pilot/">Pilot 01</a> <a href="/dashboard/" aria-current="page">Dashboard</a> <a href="/data/">Open data</a></div>
+<a href="/farms/">Farm partnerships</a> <a href="/volunteer/">Volunteer</a> <a href="/roles/">Open roles</a> <a href="/uae/">UAE setup</a> <a href="/industries/">Applications</a> <a href="/expenses/">Expenses</a> <a href="/investors/">Funding</a>
+<a href="https://github.com/opennut-ai/opennut">GitHub</a>
+</nav></details>
+</div></header>
+<main>
+<h1>Public dashboard</h1>
+<p>OpenNut’s public research record began on <time datetime="2026-12-27">27 Dec 2026</time>, when we opened the GitHub repository. We archive new counts daily.</p>
+<nav aria-label="Dashboard"><a href="#reach">Website</a> <a href="#spread">Visitor sources</a> <a href="#community">GitHub</a> <a href="#money">Finances</a> <a href="#archive">Open data</a></nav>
+<section id="reach">
+<div class="bench" aria-label="Public activity">
+<div><small>Total views</small><strong data-count="totals.views">—</strong></div>
+<div><small>Views today</small><strong data-count="today.views">—</strong></div>
+<div><small>Visible seconds</small><strong data-public="seconds">—</strong></div>
+<div><small>Actions</small><strong data-public="actions">—</strong></div>
+</div>
+
+<div class="growth" id="progress" hidden>
+<div class="plot-head">
+<h2>Website growth</h2>
+<label>Period <select id="interval"><option value="7">7 days</option><option value="30" selected>30 days</option><option value="0">All days</option></select></label>
+</div>
+<div class="switches" role="group" aria-label="Growth metric">
+<button data-series="views" aria-pressed="true">Views</button>
+<button data-series="visits" aria-pressed="false">Visits</button>
+<button data-series="seconds" aria-pressed="false">Seconds</button>
+<button data-series="actions" aria-pressed="false">Actions</button>
+</div>
+<div id="columns"></div>
+<div class="plot-head"><output id="readout"></output><label><input type="checkbox" id="running" checked> Cumulative</label></div>
+</div>
+
+<p id="live-status">Live counts require JavaScript. The saved report follows below.</p>
+<dl class="metrics" data-live hidden>
+<div><dt>Online now · estimated tabs</dt><dd data-count="activeTabs">—</dd></div><div><dt>Visits today</dt><dd data-count="today.visits">—</dd></div><div><dt>Total visits</dt><dd data-count="totals.visits">—</dd></div><div><dt>Total opt-ins</dt><dd data-count="totals.sessions">—</dd></div>
+</dl>
+<p>Visible seconds measure time in foreground tabs, including idle time. Actions count selected clicks, not completed tasks. We show seconds on days with five opt-ins and actions on days with five clicks. A dash means data is unavailable or below the threshold.</p>
+<details><summary>How counting works</summary>
+<p>Only visitors who opt in are counted. Use “Show me online” for presence only. A visible tab signals every 15 seconds. We show the higher count from the current and previous intervals. Visits and views require separate analytics consent. Total opt-ins count times sharing began in a tab. One person can contribute more than once. We cannot identify unique people.</p>
+<p>Daily counts reset at midnight UTC. Totals start on 27 December 2026. <a href="/privacy/">Measurement and privacy</a></p>
+</details>
+<h3>What visitors do</h3>
+<p>Waiting for qualifying clicks on the film, field plan, GitHub, project links and downloads.</p>
+<p>Each named action needs five clicks on a completed UTC day. Counts start when measurement is enabled. <a href="/data/history.json">Open daily JSON</a> · <a href="/data/daily.csv">Daily CSV</a></p>
+<details><summary>Saved daily report</summary>
+<p>Recorded through <time datetime="2026-12-27T09:04:51.204Z">27 Dec 2026 at 09:04 UTC</time>. Counting began partway through 27 December 2026. Earlier traffic is unknown.</p>
+<dl class="metrics"><div><dt>Estimated visits</dt><dd>14</dd></div><div><dt>Page views</dt><dd>50</dd></div></dl>
+<p>The totals include 14 estimated visits and 50 page views on 27 Dec 2026 so far.</p>
+
+<p>We update daily around 02:23 UTC. Charts and breakdowns cover completed days only. The first charts will appear after the first UTC day closes.</p>
+
+
+<p>Only opted-in page loads contribute to these figures. We count a visit when sharing begins or a page loads with an external or missing referrer. This estimates arrivals, not unique people. Repeat visits and some automated traffic can raise counts. Blockers and privacy preferences can lower them.</p>
+</details><h3>Where interest comes from</h3>
+<p>Each group needs at least five observations in a UTC day to appear. These totals include only qualifying days and may be lower than the overall figures. Countries are approximate. <a href="/privacy/">How we count</a></p>
+<p>No groups have reached the publication threshold yet.</p></section>
+<section id="spread">
+<small>Community · Daily archive</small>
+<h2>How OpenNut spreads</h2>
+<p>See where visitors came from on completed UTC days. The <a href="#reach">live overview</a> includes today.</p>
+<p id="coverage" role="status">Waiting for the first completed day.</p>
+<div id="timeline" hidden>
+<label for="day">Through <strong id="through"></strong> UTC</label>
+<input id="day" type="range" min="0" step="1">
+<label>Show <select id="series"><option value="channel">Verified signups</option><option value="source">Visit sources</option><option value="country">Visitor countries</option><option value="region">Signup countries</option><option value="topic">Interests</option><option value="seconds">Visible time in minutes</option></select></label>
+<div id="chart"></div>
+<div id="ranking"></div>
+<h3 id="tree-heading" hidden>Invitation tree by generation</h3>
+<div id="generations"></div>
+</div>
+<p>Groups need five observations per UTC day. Time requires five opt-ins. Missing or withheld values stay blank. Published totals can undercount. Visible time measures foreground tabs, including idle time.</p>
+<p><a href="/data/history.json">Download daily JSON</a> · <button id="copy-data">Copy data link</button> · <a href="/share/">Share OpenNut</a></p>
+</section>
+
+<section id="community"><h2>GitHub activity</h2>
+<p><a href="https://github.com/opennut-ai/opennut">opennut-ai/opennut</a> · 27 Dec 2026</p>
+<dl class="metrics"><div><dt>Stars</dt><dd>0</dd></div><div><dt>Forks</dt><dd>1</dd></div><div><dt>Watchers</dt><dd>0</dd></div><div><dt>Open issues</dt><dd>1</dd></div><div><dt>Open pull requests</dt><dd>4</dd></div></dl>
+<figure><svg viewBox="0 0 600 170" role="img" aria-label="GitHub stars, 1 observations. Latest value 0">
+  <path d="M45 20H575 M45 130H575" stroke="#bbb"/>
+  <text x="35" y="25" text-anchor="end">1</text><text x="35" y="134" text-anchor="end">0</text>
+  <path d="M45 130" fill="none" stroke="black" stroke-width="2"/><circle cx="45" cy="130" r="3"><title>2026-12-27 · 0</title></circle>
+  <text x="45" y="156">2026-12-27</text>
+  
+  </svg><figcaption>GitHub stars · First observation</figcaption></figure>
+<h3 id="contributors">Volunteer contributions</h3>
+<p>2 GitHub accounts have contributed to the project so far, excluding bots.</p>
+<table><caption>Public GitHub accounts by authored commits</caption><thead><tr><th scope="col">Volunteer</th><th scope="col">Commits</th></tr></thead><tbody><tr><th scope="row"><a href="https://github.com/opennut-ai/opennut/commits/main/?author=amaljosea">@amaljosea</a></th><td>44</td></tr><tr><th scope="row"><a href="https://github.com/opennut-ai/opennut/commits/main/?author=mohan-dayal">@mohan-dayal</a></th><td>9</td></tr></tbody></table>
+<p>We count commits on <a href="https://github.com/opennut-ai/opennut/commits/177329a04948710e18fd12f2371d25b88cae1d78/">main at the last snapshot</a> with a linked human GitHub account. Reviews, discussion, offline work and some co-authored changes are outside this count.</p>
+<a href="/volunteer/">Volunteer by submitting a proposal →</a></section>
+<section id="money"><h2>Financial record</h2>
+<p><a href="/investors/">Outside investment is closed.</a> OpenNut has no bank account. We record verified expenses manually.</p>
+<h3>Personal budget and expenses</h3>
+<p>Amal has set aside <strong>US$10,000.00</strong> personally. This amount is a planning budget. OpenNut has received no transfer of these funds.</p>
+<figure class="bars"><div>Personal budget equivalent <strong>AED 36,725.00</strong>
+<svg viewBox="0 0 500 10" aria-hidden="true"><rect width="500" height="10" fill="#eee"/><rect width="500" height="10"/></svg></div><div>Expenses paid personally <strong>AED 953.56</strong>
+<svg viewBox="0 0 500 10" aria-hidden="true"><rect width="500" height="10" fill="#eee"/><rect width="12.982437031994554" height="10"/></svg></div><figcaption>Recorded expenses equal 2.6% of the personal budget.</figcaption></figure>
+<p>For comparison, we use <a href="https://centralbank.ae/en/forex-eibor/exchange-rates/">AED 3.6725 per US dollar</a>. This chart shows relative amounts. It does not report a bank balance.</p>
+<p><strong>Project income</strong> · No confirmed receipts</p>
+<p><a href="/expenses/">Itemized expenses</a> · <a href="/data/ledger.json">Download ledger</a></p></section>
+<section id="archive"><h2>Open data</h2>
+<p><a href="/data/">Open data library</a> · <a href="/data/daily.csv" download>Daily CSV</a> · <a href="/data/history.json">Full history (JSON)</a> · <a href="/data/ledger.json">Ledger (JSON)</a> · <a href="https://github.com/opennut-ai/opennut/tree/main/analytics">Methods and code</a></p>
+<p>Browse the <a href="https://github.com/opennut-ai/opennut/tree/main/website/data">GitHub database</a> or check the <a href="https://github.com/opennut-ai/opennut/actions/workflows/dashboard.yml">daily pipeline</a>.</p>
+<p>Blank entries mean no observation. GitHub counts are snapshots. The table and daily CSV cover completed UTC days for website traffic. The JSON history also includes the latest partial day.</p>
+<table><caption>Latest 30 observations</caption><thead><tr><th scope="col">Date (UTC)</th><th scope="col">Visits</th><th scope="col">Views</th><th scope="col">Stars</th></tr></thead>
+<tbody><tr><th scope="row">2026-12-27</th><td>—</td><td>—</td><td>0</td></tr></tbody></table></section></main>
+<footer>
+<span>OpenNut · Inception stage</span>
+<nav aria-label="More"><a href="/community/">Community</a> <a href="/industries/">Applications</a> <a href="/investors/">Funding</a> <a href="/expenses/">Expenses</a> <a href="/privacy/">Privacy</a>
+<a href="https://github.com/opennut-ai/opennut/blob/main/LICENSE">MIT license</a>
+<a href="https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md">Contribute ↗</a></nav>
+<p hidden id="choice"><span id="consent-info">Share online status, visits, views, visible time and selected clicks? Time is also saved in this tab. For presence alone, open the online count and choose “Show me online”.</span> <a href="/privacy/">Privacy</a> <button type="button" id="consent">Allow counts</button> <button type="button" id="decline">Decline</button></p>
+</footer>
+</body>
+</html>
