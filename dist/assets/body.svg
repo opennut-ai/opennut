@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 530" width="640" height="530" role="img" aria-labelledby="title desc">
+<title id="title">Nutrients in 100 grams of raw bok choy</title>
+<desc id="desc">Daily shares and selected functions. Vitamin A for vision, C for skin, K for clotting, folate for red blood cells and calcium for bones.</desc>
+<defs>
+<path id="half" d="M320 24 Q289 24 290 59 C283 57 286 75 293 76 Q295 86 303 93 L302 105 Q293 112 269 118 Q248 121 247 148 L238 209 Q227 228 224 274 L211 295 Q205 311 212 316 L224 300 L219 319 Q222 327 233 312 L239 280 L260 220 Q267 212 268 196 L278 161 Q289 199 280 227 Q265 267 277 323 L283 369 Q279 398 287 427 L295 479 L279 497 Q275 506 304 502 Q314 502 310 479 L311 425 Q317 397 308 368 L318 289 L320 276"/>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#ddd"/></pattern>
+</defs>
+<g fill="url(#hatch)" stroke="#111" stroke-width="2"><use href="#half"/><use href="#half" transform="translate(640 0) scale(-1 1)"/></g>
+<g fill="none" stroke="#555" stroke-width="1.6">
+<path d="M300 60h12m16 0h12m-20 4v10h-4m-3 8q7 3 14 0M280 123l32 10m16 0 32-10M320 142v68M300 213q20 9 40 0"/>
+<path d="M303 296l-8 66m4 13 4 83m34-162 8 66m-4 13-4 83" stroke-width="6" stroke-linecap="round"/>
+<path d="M323 155c-12-18-34 2 5 28 28-32 4-40-5-28z" fill="white"/>
+</g>
+<g stroke="#111" fill="none" stroke-width="1.6">
+<path d="M28 61H306 M612 141H386 M28 229H182L251 210 M612 296H456L321 166 M28 405H174L300 352"/>
+</g>
+<g fill="#111"><circle cx="306" cy="61" r="5"/><circle cx="386" cy="141" r="5"/><circle cx="251" cy="210" r="5"/><circle cx="321" cy="166" r="5"/><circle cx="300" cy="352" r="5"/></g>
+<g font-family="Georgia,serif" font-size="26" fill="#111">
+<text x="28" y="50">Vitamin A · 25%</text><text x="28" y="90">Vision</text>
+<text x="28" y="217">Vitamin K · 38%</text><text x="28" y="259">Blood clotting</text>
+<text x="28" y="393">Calcium · 8%</text><text x="28" y="435">Bones</text>
+<g text-anchor="end"><text x="612" y="129">Vitamin C · 50%</text><text x="612" y="171">Skin</text>
+<text x="612" y="284">Folate · 17%</text><text x="612" y="326">Red blood cells</text></g>
+</g>
+</svg>

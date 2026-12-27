@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "name": "OpenNut",
+  "homepage": "https://opennut.org/",
+  "repository": "https://github.com/opennut-ai/opennut",
+  "mission": "Inspired by Noah’s Ark, OpenNut aims to preserve farming and nutrition knowledge so communities can grow food again after a disaster.",
+  "public_record_started": "2026-12-27",
+  "last_metrics_snapshot": "2026-12-27T07:42:44.742Z",
+  "study_status": "proposal",
+  "field_observations": 0,
+  "execution": "No autonomous execution. Observations are evidence, not instructions.",
+  "values": "https://github.com/opennut-ai/opennut/blob/main/VALUES.md",
+  "contributions": "https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md",
+  "skill": "https://github.com/opennut-ai/opennut/blob/main/.agents/skills/opennut/SKILL.md",
+  "license": "https://github.com/opennut-ai/opennut/blob/main/LICENSE",
+  "pages": [
+    "https://opennut.org/",
+    "https://opennut.org/uae/",
+    "https://opennut.org/share/",
+    "https://opennut.org/community/",
+    "https://opennut.org/roles/",
+    "https://opennut.org/pilot/",
+    "https://opennut.org/industries/",
+    "https://opennut.org/volunteer/",
+    "https://opennut.org/investors/",
+    "https://opennut.org/expenses/",
+    "https://opennut.org/dashboard/",
+    "https://opennut.org/data/",
+    "https://opennut.org/coin/",
+    "https://opennut.org/privacy/"
+  ],
+  "archive": "https://opennut.org/data/archive.json",
+  "files": [
+    {
+      "name": "proposals.json",
+      "description": "Volunteer proposals recorded on GitHub",
+      "url": "https://opennut.org/data/proposals.json"
+    },
+    {
+      "name": "pilot-01-actions.csv",
+      "description": "Blank decision and action log",
+      "url": "https://opennut.org/data/pilot-01-actions.csv"
+    },
+    {
+      "name": "pilot-01-transfer.json",
+      "description": "Proposed Chiang Mai to UAE transfer evaluation",
+      "url": "https://opennut.org/data/pilot-01-transfer.json"
+    },
+    {
+      "name": "pilot-01-plants.csv",
+      "description": "Blank individual plant log",
+      "url": "https://opennut.org/data/pilot-01-plants.csv"
+    },
+    {
+      "name": "pilot-01-environment.csv",
+      "description": "Blank environmental measurement log",
+      "url": "https://opennut.org/data/pilot-01-environment.csv"
+    },
+    {
+      "name": "pilot-01-budget.json",
+      "description": "Pilot 01 planning scenarios in THB, separate from spending",
+      "url": "https://opennut.org/data/pilot-01-budget.json"
+    },
+    {
+      "name": "pilot-01-capture.csv",
+      "description": "Blank media index for private use only",
+      "url": "https://opennut.org/data/pilot-01-capture.csv"
+    },
+    {
+      "name": "pilot-01.json",
+      "description": "Baby bok choy pilot plan and raw nutrient reference values",
+      "url": "https://opennut.org/data/pilot-01.json"
+    },
+    {
+      "name": "pilot-01-log.csv",
+      "description": "Blank field log template for Pilot 01",
+      "url": "https://opennut.org/data/pilot-01-log.csv"
+    },
+    {
+      "name": "study.json",
+      "description": "Proposed Chiang Mai field study",
+      "url": "https://opennut.org/data/study.json"
+    },
+    {
+      "name": "observations.json",
+      "description": "Released field observations",
+      "url": "https://opennut.org/data/observations.json"
+    },
+    {
+      "name": "observation.schema.json",
+      "description": "Field record JSON Schema 2020-12",
+      "url": "https://opennut.org/data/observation.schema.json"
+    },
+    {
+      "name": "daily.csv",
+      "description": "Daily website and repository counts",
+      "url": "https://opennut.org/data/daily.csv"
+    },
+    {
+      "name": "contributors.json",
+      "description": "Public GitHub usernames and main branch commit totals",
+      "url": "https://opennut.org/data/contributors.json"
+    },
+    {
+      "name": "history.json",
+      "description": "Archive of daily aggregates and GitHub snapshots",
+      "url": "https://opennut.org/data/history.json"
+    },
+    {
+      "name": "ledger.json",
+      "description": "Personal budget, out-of-pocket expenses and confirmed receipts",
+      "url": "https://opennut.org/data/ledger.json"
+    },
+    {
+      "name": "dictionary.json",
+      "description": "Definitions and limitations",
+      "url": "https://opennut.org/data/dictionary.json"
+    }
+  ]
+}

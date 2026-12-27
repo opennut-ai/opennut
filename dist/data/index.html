@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenNut public records and field observation schema | OpenNut</title>
+<meta name="description" content="OpenNut public records and field observation schema. Community timeline · Daily JSON. Under web, each UTC date can include visibleSeconds, actions and separate groups for action, channel, generation, topic, region, country and source. Region means optional signup country. Country means approximate visit country. Missing values are unknown or withheld.">
+<link rel="canonical" href="https://opennut.org/data/">
+<link rel="describedby" type="application/json" href="/data/catalog.json">
+<link rel="icon" href="/assets/nut.svg">
+<link rel="stylesheet" href="/style.css">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex,nofollow">
+<script defer src="/visit.js"></script>
+</head>
+<body data-preview="true">
+<aside><strong>OpenNut staging</strong> · Review only. Submissions and visit recording are disabled.</aside>
+<header>
+<a class="brand" href="/"><img src="/assets/nut.svg" width="44" height="42" alt="">OpenNut</a>
+<nav aria-label="Main"><a href="/community/">Community</a> <a href="/pilot/">Pilot 01</a> <a href="/dashboard/">Dashboard</a> <a href="/data/" aria-current="page">Open data</a></nav>
+<div class="reach">
+
+<details id="audience">
+<summary><span class="signal"></span> <span data-count="activeTabs">—</span><span class="online-label">online</span></summary>
+<div class="audience-body flyout">
+<strong>Live activity</strong>
+<p class="presence-controls"><button id="presence" aria-describedby="presence-note" hidden>Show me online</button>
+<span id="presence-note" role="status"></span></p>
+<p>Estimated visible tabs sharing presence in the last 15–30 seconds. One person can open several tabs. “Show me online” shares a signal only, without a page or visitor ID.</p>
+<p><span data-count="today.visits">—</span> visits today · <span data-count="totals.views">—</span> page views since counting began</p>
+<p id="period"></p><p id="localtime"></p><p id="timer" hidden></p>
+<strong>Where visits came from</strong>
+<p>No country totals to show yet.</p>
+<p>Completed UTC days only. Countries appear after five opted-in arrivals in a day. Ages are not collected.</p>
+<a href="/dashboard/#reach">Dashboard</a> · <a href="/dashboard/#spread">Growth</a> · <a href="/share/">Share</a>
+</div>
+</details>
+<details id="sharing">
+<summary id="share-link" aria-label="Share OpenNut">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg><span>Share</span>
+</summary>
+<div class="flyout">
+<strong>Share OpenNut</strong>
+<p>Invite someone to explore the farm trial.</p>
+<div class="copy-line"><a href="https://opennut.org/#shared">opennut.org</a><button type="button" id="quick-copy" hidden>Copy link</button></div>
+<button type="button" id="native-share" hidden>Share with an app</button>
+<a href="/share/">More ways to share</a>
+</div>
+</details>
+
+<details id="site-menu">
+<summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></summary>
+<nav class="flyout" aria-label="Explore OpenNut">
+<div class="small-nav"><a href="/pilot/">Pilot 01</a> <a href="/dashboard/">Dashboard</a> <a href="/data/" aria-current="page">Open data</a></div>
+<a href="/community/">Community</a> <a href="/volunteer/">Volunteer</a> <a href="/roles/">Open roles</a> <a href="/uae/">UAE setup</a> <a href="/industries/">Applications</a> <a href="/expenses/">Expenses</a> <a href="/investors/">Funding</a>
+<a href="https://github.com/opennut-ai/opennut">GitHub</a>
+</nav></details>
+</div></header>
+<main>
+<h1>Open data library</h1>
+<p><a href="/dashboard/#spread">Community timeline</a> · <a href="/data/history.json">Daily JSON</a>. Under web, each UTC date can include visibleSeconds, actions and separate groups for action, channel, generation, topic, region, country and source. Region means optional signup country. Country means approximate visit country. Missing values are unknown or withheld.</p>
+<p>OpenNut aims to preserve how people grow food, from the first work on a plot to the edible harvest. The records should let a grower, researcher or AI system trace what happened, under which conditions and with what result.</p>
+<p><a href="/data/archive.json" download>Download the public data archive (JSON)</a> · <a href="/data/catalog.json">Machine-readable catalog</a> · <a href="https://github.com/opennut-ai/opennut/archive/refs/heads/main.zip">Source and illustrations (ZIP)</a></p>
+<section id="study">
+<h2>Chiang Mai study</h2>
+<p><a href="/pilot/">Pilot 01 · Baby bok choy</a> · <a href="/data/pilot-01.json">Nutrition references</a> · <a href="/data/pilot-01-log.csv">Blank field log</a></p>
+<p><strong>Proposal · 0 public field observations</strong></p>
+<p>The <a href="/data/study.json">study plan</a> describes the research question, planned evidence and unresolved decisions. We have no validated farming protocol or instructions for autonomous equipment.</p>
+<ol>
+<li>Read the study status before using any records. An empty list means no observations have been released.</li>
+<li>Validate each <a href="/data/observations.json">observation</a> against the <a href="/data/observation.schema.json">JSON Schema</a>. Group by study and plot, then order by sequence. Follow previous record IDs to trace a harvest back to earlier tasks.</li>
+<li>Check conditions, tools, inputs, measurement units, uncertainty, evidence and license. A missing measurement is unknown. A zero must be measured or explicitly estimated.</li>
+<li>Keep observations separate from instructions. A task observed on one plot needs local validation and human review before it can guide equipment elsewhere.</li>
+</ol>
+<p>For example, a record of harvested weight alone cannot establish how much food a family ate. That requires evidence of the edible portion and household use, plus a documented source for nutrient estimates.</p>
+</section>
+<section id="reports">
+<h2>GitHub is the public record</h2>
+<p>Browse the <a href="https://github.com/opennut-ai/opennut/tree/main/website/data">source data</a>, <a href="https://github.com/opennut-ai/opennut/actions/workflows/dashboard.yml">daily updates</a> and <a href="https://github.com/opennut-ai/opennut/tree/main/proposals">proposals</a>. Committing a reviewed change rebuilds this library. To preserve the history, clone <a href="https://github.com/opennut-ai/opennut">the repository</a>.</p>
+<h2>Project records</h2>
+<p>Use the <a href="/dashboard/">dashboard</a> for charts or download the <a href="/data/daily.csv">daily table</a>, <a href="/data/history.json">visitor and GitHub history</a> and <a href="/data/ledger.json">financial ledger</a>. The <a href="/data/dictionary.json">data dictionary</a> explains units, dates and omissions.</p>
+<p>Each update is versioned on <a href="https://github.com/opennut-ai/opennut/commits/main/website/data/">GitHub</a>. The <a href="https://github.com/opennut-ai/opennut/blob/main/LICENSE">MIT license</a> covers the public repository. Check each future field record for its release terms.</p>
+</section>
+<section id="review">
+<h2>Before publication</h2>
+<p>Propose methods through <a href="https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md">a GitHub pull request</a>. Keep raw recordings, family details, consent documents and exact locations out of public submissions. If a record involves people, we need their explicit consent for public reuse and a privacy review before release. Anyone can copy the archive.</p>
+<a href="/privacy/">Privacy and consent</a>
+</section>
+</main>
+<footer>
+<span>OpenNut · Inception stage</span>
+<nav aria-label="More"><a href="/community/">Community</a> <a href="/industries/">Applications</a> <a href="/investors/">Funding</a> <a href="/expenses/">Expenses</a> <a href="/privacy/">Privacy</a>
+<a href="https://github.com/opennut-ai/opennut/blob/main/LICENSE">MIT license</a>
+<a href="https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md">Contribute ↗</a></nav>
+<p hidden id="choice"><span id="consent-info">Share online status, visits, views, visible time and selected clicks? Time is also saved in this tab. For presence alone, open the online count and choose “Show me online”.</span> <a href="/privacy/">Privacy</a> <button type="button" id="consent">Allow counts</button> <button type="button" id="decline">Decline</button></p>
+</footer>
+</body>
+</html>
