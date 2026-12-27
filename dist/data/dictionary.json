@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "time": "UTC. Website data starts partway through 2026-12-27. The public timeline begins with repository creation, not legal incorporation.",
+  "missing": "An absent day, blank CSV cell or null means unknown or unavailable. Zero means no recorded events, which can also result from instrumentation failure.",
+  "history.json": {
+    "lastSnapshot": "UTC time of the latest GitHub snapshot",
+    "github": "Daily point-in-time counts for opennut-ai/opennut. Watchers are subscribers. Open issues exclude open pull requests.",
+    "partial": "Current UTC day at the time of the snapshot. Only visits and views. Excluded from daily.csv and replaced on refresh.",
+    "web": "Completed days only. Measurement requires opt-in. No visitor identifier or unique visitor metric.",
+    "sessions": "Times a tab opted in, including repeat opt-ins. No unique user count.",
+    "views": "Accepted page loads",
+    "visits": "Opt-in starts and subsequent arrivals with an external or absent referrer",
+    "groups": "Separate daily histograms. Counts under 5 are omitted. Never join dimensions to infer people.",
+    "visibleSeconds": "Foreground tab seconds, including idle time. Released for days with at least five opt-ins.",
+    "actions": "Selected clicks and general link copies. Released from five actions in a UTC day. Each action type must independently qualify for a breakdown.",
+    "country": "Approximate country code or Unknown, per arrival",
+    "source": "Broad referral category per arrival",
+    "path": "Known page path per view",
+    "device": "Inferred device class per arrival",
+    "browser": "Inferred browser family per arrival",
+    "system": "Inferred operating system per arrival"
+  },
+  "contributors.json": "Snapshot of public GitHub User logins and authored commit counts reachable from the recorded main branch head. Bot accounts and unlinked identities are omitted.",
+  "ledger.json": {
+    "minor": "Integer hundredths of the stated currency",
+    "expense": "Documented expense",
+    "income": "Confirmed receipt",
+    "personal_budget": "Budget held personally by Amal, excluded from project income and bank balances"
+  },
+  "observations.json": "Array of reviewed observations. See observation.schema.json for fields, permitted units and review requirements. Empty means no release.",
+  "study.json": "Proposed scope and method, not findings or executable instructions"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chiang-mai-01",
+  "name": "Chiang Mai family farm study",
+  "status": "proposal",
+  "question": "Can a family of three meet its basic nutritional needs through regenerative agriculture with a partner farm?",
+  "location": {"region": "Chiang Mai", "country": "TH"},
+  "household_size": 3,
+  "planned_sources": ["first-person video", "first-person audio", "geospatial observations", "harvest records"],
+  "public_location_resolution": "region",
+  "proposed_method": [
+    "Describe the starting conditions of a plot without revealing a household or precise location.",
+    "Document each task in order, including its inputs, tools, duration, conditions and observed outcome.",
+    "Link harvests to the plot and prior tasks. Distinguish total harvested mass from edible mass.",
+    "Link any nutrition estimate to a food composition source, measurement basis and uncertainty. Record missing evidence as unknown.",
+    "Review evidence, consent and rights before releasing a record."
+  ],
+  "open_questions": [
+    "Which nutritional reference values and study period should be used?",
+    "How should crop losses, food obtained elsewhere and gaps in measurement be handled?",
+    "What evidence would justify transferring a task to another climate or a robot?"
+  ],
+  "validated_protocol": false,
+  "autonomous_execution_authorized": false,
+  "results": null
+}

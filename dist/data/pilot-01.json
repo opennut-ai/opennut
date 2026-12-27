@@ -1,0 +1,49 @@
+{
+  "id":"pilot-01",
+  "study":"chiang-mai-01",
+  "region":"Chiang Mai, Thailand",
+  "status":"planned, seeking a local volunteer",
+  "crop":"baby bok choy",
+  "target_plants":100,
+  "approximate_plot_m2":10,
+  "review_days_after_germination":35,
+  "results":null,
+  "budget":"pilot-01-budget.json",
+  "field_log":"pilot-01-log.csv",
+  "private_capture_template":"pilot-01-capture.csv",
+  "release_plan":["v1 reviewed field measurements","v2 consent-cleared annotated task clips","v3 calibrated spatial and sensor records"],
+  "household_participation":false,
+  "food_reference":"Raw bok choy, edible portion. Proxy for baby bok choy, not a measured harvest.",
+  "basis_g":100,
+  "sources":{
+    "additional_composition":"https://tera.poradna.net/files/42341-cabbage-and-other-vegetables-pdf#page=1",
+    "additional_fields":"USDA SR24, raw pak-choi, cholesterol, B5, choline, copper, manganese, selenium",
+    "composition":"https://edis.ifas.ufl.edu/publication/HS1337/pdf#page=4",
+    "daily_values":"https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+    "energy":"https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label",
+    "timing":"https://www.uog.edu/_resources/files/wptrc/BokChoy.pdf#page=3"
+  },
+  "columns":["nutrient","unit","amount_per_100_g","daily_reference_or_null"],
+  "reference_note":"FDA Daily Values for adults and ages 4 and up. Energy uses a general 2000 kcal benchmark. Divide amount by reference and multiply by 100. Null means no comparison made.",
+  "groups":{
+    "Energy and macronutrients":[
+      ["Energy","kcal",13,2000],["Protein","g",1.5,50],["Carbohydrate","g",2.18,275],
+      ["Fiber","g",1,28],["Total sugars","g",1.18,null],["Fat","g",0.2,78],
+      ["Saturated fat","g",0.027,20],["Monounsaturated fat","g",0.011,null],
+      ["Polyunsaturated fat","g",0.096,null],["Cholesterol","mg",0,300],["Water","g",95.32,null]
+    ],
+    "Vitamins":[
+      ["Vitamin C","mg",45,90],["Vitamin K","µg",45.5,120],["Vitamin A (RAE)","µg",223,900],
+      ["Folate (DFE)","µg",66,400],["Vitamin B6","mg",0.194,1.7],
+      ["Thiamin (B1)","mg",0.04,1.2],["Riboflavin (B2)","mg",0.07,1.3],
+      ["Niacin (B3)","mg",0.5,null],["Vitamin B12","µg",0,2.4],
+      ["Pantothenic acid (B5)","mg",0.088,5],["Choline","mg",6.4,550],
+      ["Vitamin D","µg",0,20],["Vitamin E","mg",0.09,15]
+    ],
+    "Minerals":[
+      ["Calcium","mg",105,1300],["Potassium","mg",252,4700],["Magnesium","mg",19,420],
+      ["Iron","mg",0.8,18],["Phosphorus","mg",37,1250],["Sodium","mg",65,2300],["Zinc","mg",0.19,11],
+      ["Copper","mg",0.021,0.9],["Manganese","mg",0.159,2.3],["Selenium","µg",0.5,55]
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="254" viewBox="0 0 640 254">
+<defs>
+<pattern id="row" x="89" y="24" width="29" height="30" patternUnits="userSpaceOnUse"><circle cx="14.5" cy="15" r="5"/></pattern>
+</defs>
+<g stroke="black" fill="url(#row)"><rect x="89" y="24" width="493" height="90"/><rect x="89" y="144" width="493" height="90"/></g>
+<g stroke="#111" fill="white"><circle cx="567.5" cy="99" r="6"/><circle cx="567.5" cy="219" r="6"/></g>
+<g font-family="Georgia,serif" font-size="22"><text x="14" y="76">Bed A</text><text x="14" y="197">Bed B</text><text x="335" y="137" text-anchor="middle">0.5 m path · schematic</text></g>
+</svg>
