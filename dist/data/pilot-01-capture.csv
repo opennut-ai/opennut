@@ -1,0 +1,1 @@
+schema_version,task_id,plot_alias,day_from_planting,action,tool,object,precondition,outcome,exception,media_id,local_start_iso_with_offset,duration_s,video_fps,audio_hz,sync_offset_ms,local_x_cm,local_y_cm,position_uncertainty_cm,measurement_method,sha256,recording_consent,release_consent,rights_review,privacy_review,release_status,delete_by
