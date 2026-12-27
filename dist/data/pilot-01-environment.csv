@@ -1,0 +1,1 @@
+plot_alias,station_id,day_from_planting,local_timestamp_with_offset,device_id,variable,value,unit,height_or_depth_cm,method,calibration_reference,accuracy,quality_flag,gap_reason,source,task_id
