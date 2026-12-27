@@ -1,0 +1,17 @@
+{
+  "version":1,
+  "source_study":"chiang-mai-01",
+  "pilot":"pilot-01",
+  "lab_mission":"Capture reproducible field evidence in Chiang Mai, including decisions, exceptions and failed operations.",
+  "project_mission":"Use the Chiang Mai dataset to establish and harvest a UAE crop without human intervention.",
+  "status":"research plan only",
+  "autonomous_execution_authorized":false,
+  "uae_site":null,
+  "results":null,
+  "links":{"field":"pilot-01-log.csv","environment":"pilot-01-environment.csv","media":"pilot-01-capture.csv","plants":"pilot-01-plants.csv","decisions":"pilot-01-actions.csv"},
+  "join_rules":["Give each task one stable task_id across all files.","Use plot_alias and station_id for environmental series. Link by time interval and recorded timezone.","Use bed, row, station and replacement_number for plants. Store location only in the plot frame.","Keep raw data private. Retain the version, units, measurement error, calibration and release permission of each exported record."],
+  "local_checks":["site access and constraints","soil texture, pH, salinity and drainage","water quality, availability and delivery","temperature, humidity, radiation and wind","cultivar and growing environment","equipment geometry, calibration and safety limits"],
+  "milestones":["independent reconstruction","held-out UAE observation and local comparison","simulation with faults","supervised isolated task tests","supervised full cycle","independently reviewed intervention-free cycle"],
+  "outcomes":["human interventions by type","completed tasks","missing evidence","emergency stops","harvested heads","edible kg per m2","irrigation L per edible kg","energy kWh per edible kg"],
+  "missing_value_rule":"Blank means unknown. Record why. Withhold any dependent recommendation."
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Turn verified OpenNut contributions into AI-assisted research video updates",
+    "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/ai-research-video-updates.md",
+    "status": "proposal"
+  },
+  {
+    "title": "OpenNut Community: a welcoming space for shared ideas",
+    "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/community-space.md",
+    "status": "proposal"
+  },
+  {
+    "title": "Make OpenNut multilingual and accessible to more people",
+    "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/multilingual-accessibility.md",
+    "status": "proposal"
+  },
+  {
+    "title": "Explore a US-facing GoFundMe campaign for OpenNut",
+    "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/us-gofundme-community-fundraising.md",
+    "status": "proposal"
+  },
+  {
+    "title": "Add a website-wide AI assistant for search, navigation and idea sharing",
+    "url": "https://github.com/opennut-ai/opennut/blob/main/proposals/website-wide-ai-assistant.md",
+    "status": "proposal"
+  }
+]
