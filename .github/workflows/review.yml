@@ -19,7 +19,7 @@ jobs:
       statuses: read
     steps:
       # This checkout is always trusted main. Never run the submitted build in this job.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 0
