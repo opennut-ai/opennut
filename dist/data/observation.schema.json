@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opennut.org/data/observation.schema.json",
+  "title": "OpenNut public field observation v1",
+  "description": "A reviewed observation of one task, never a machine command. Exclude names, precise locations, raw media and private records.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id","study","plot","sequence","month","crop","conditions","task","inputs","outcome","measurements","source","review","license","execution"],
+  "properties": {
+    "id": {"$ref":"#/$defs/id"},
+    "study": {"const":"chiang-mai-01"},
+    "plot": {"$ref":"#/$defs/id","description":"Public plot alias with no geographic encoding."},
+    "sequence": {"type":"integer","minimum":1},
+    "previous": {"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/id"}},
+    "month": {"type":"string","pattern":"^[0-9]{4}-(0[1-9]|1[0-2])$"},
+    "crop": {"type":["string","null"],"minLength":1},
+    "conditions": {"$ref":"#/$defs/text"},
+    "task": {"$ref":"#/$defs/text"},
+    "tools": {"type":"array","items":{"$ref":"#/$defs/text"}},
+    "inputs": {"type":"array","items":{"$ref":"#/$defs/quantity"}},
+    "outcome": {"$ref":"#/$defs/text"},
+    "limitations": {"$ref":"#/$defs/text"},
+    "measurements": {"type":"array","items":{"$ref":"#/$defs/quantity"}},
+    "source": {"$ref":"#/$defs/text","description":"Public evidence citation or record reference, without personal details."},
+    "review": {
+      "type":"object","additionalProperties":false,
+      "required":["evidence","privacy","rights","consent"],
+      "properties":{
+        "evidence":{"const":"reviewed"},"privacy":{"const":"reviewed"},
+        "rights":{"const":"cleared"},"consent":{"enum":["explicit-public-release","no-human-data"]}
+      }
+    },
+    "license": {"$ref":"#/$defs/text","description":"Approved SPDX license identifier for this specific release."},
+    "execution": {"const":"observation-only"}
+  },
+  "$defs": {
+    "id":{"type":"string","pattern":"^[a-z][a-z0-9-]{0,63}$"},
+    "text":{"type":"string","minLength":1,"maxLength":2000},
+    "quantity":{
+      "type":"object","additionalProperties":false,
+      "required":["name","value","unit","method","uncertainty"],
+      "properties":{
+        "name":{"$ref":"#/$defs/text"},
+        "value":{"type":"number"},
+        "unit":{"enum":["kg","g","mg","L","mL","m2","mm","min","Cel","kcal","kJ","count","%"]},
+        "method":{"$ref":"#/$defs/text","description":"Measurement method or estimation source including the basis of any nutrition estimate."},
+        "uncertainty":{"type":["number","null"],"minimum":0,"description":"Absolute uncertainty in the same unit, or null if unknown."}
+      }
+    }
+  }
+}
